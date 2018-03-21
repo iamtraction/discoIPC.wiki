@@ -104,3 +104,6 @@ Terminate connection to Discord IPC Socket.
 ```py
 client.disconnect()
 ```
+
+## Working Examples
+For complete working examples, see: https://github.com/k3rn31p4nic/discoIPC#examples
