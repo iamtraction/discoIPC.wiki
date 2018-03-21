@@ -56,9 +56,10 @@ Update User's Discord activity.
 | party | `object` |  |  |
 | party.id | `string` | id of the player's party, lobby, or group | "ae488379-351d-4a4f-ad32-2b9b01c91657" |
 | party.size | `array` | array of current size of the player's party, lobby, or group and maximum size of the player's party, lobby, or group | [ 1, 5 ] |
-| matchSecret | `string` | unique hashed string for Spectate and Join | "MmhuZToxMjMxMjM6cWl3amR3MWlqZA==" |
-| spectateSecret | `string` | unique hashed string for Spectate button | "MTIzNDV8MTIzNDV8MTMyNDU0" |
-| joinSecret | `string` | unique hashed string for chat invitations and Ask to Join | "MTI4NzM0OjFpMmhuZToxMjMxMjM=" |
+| secrets | `object` |  |  |
+| secrets.match | `string` | unique hashed string for Spectate and Join | "MmhuZToxMjMxMjM6cWl3amR3MWlqZA==" |
+| secrets.spectate | `string` | unique hashed string for Spectate button | "MTIzNDV8MTIzNDV8MTMyNDU0" |
+| secrets.join | `string` | unique hashed string for chat invitations and Ask to Join | "MTI4NzM0OjFpMmhuZToxMjMxMjM=" |
 | instance | `boolean` | marks the matchSecret as a game session with a specific beginning and end | True |
 
 
